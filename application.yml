@@ -11,3 +11,8 @@ spring:
       hibernate:
         format_sql: true
 
+eureka:
+  instance:
+    hostname: localhost
+    prefer-ip-address: true
+    ip-address: 127.0.0.1
