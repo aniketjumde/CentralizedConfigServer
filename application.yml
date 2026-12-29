@@ -2,6 +2,7 @@ spring:
   datasource:
     username: root
     password: root
+
   jpa:
     show-sql: true
     hibernate:
@@ -10,3 +11,7 @@ spring:
       hibernate:
         format_sql: true
 
+eureka:
+  instance:
+    prefer-ip-address: true
+    ip-address: 127.0.0.1
