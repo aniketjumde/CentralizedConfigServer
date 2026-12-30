@@ -1,4 +1,7 @@
 spring:
+  application:
+    name: order-service
+
   datasource:
     username: root
     password: root
@@ -16,14 +19,17 @@ eureka:
     hostname: localhost
     prefer-ip-address: true
     ip-address: 127.0.0.1
+
 management:
   endpoints:
     web:
       exposure:
-        include: '*'
+        include: health,info,metrics,prometheus
+
   tracing:
     sampling:
       probability: 1.0
-    export:
-      zipkin:
-        endpoint: http://localhost:9411/api/v2/spans
+
+  zipkin:
+    tracing:
+      endpoint: http://localhost:9411/api/v2/spans
